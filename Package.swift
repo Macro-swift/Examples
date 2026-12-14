@@ -1,4 +1,4 @@
-// swift-tools-version:6.0
+// swift-tools-version:6.2
 
 import PackageDescription
 
@@ -23,9 +23,9 @@ let package = Package(
     // A lot of packages for demonstration purposes, only add what you
     // actually need in your own project.
     .package(url: "https://github.com/Macro-swift/Macro.git",
-             from: "1.0.22"),
+             from: "1.0.74"),
     .package(url: "https://github.com/Macro-swift/MacroExpress.git",
-             from: "1.0.26"),
+             from: "1.0.74"),
     .package(url: "https://github.com/Macro-swift/MacroLambda.git",
              from: "0.6.0"),
     .package(url: "https://github.com/AlwaysRightInstitute/cows",
